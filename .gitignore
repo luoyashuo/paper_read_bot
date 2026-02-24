@@ -1,0 +1,5 @@
+arxiv_papers/
+arxiv_papers_translation/
+db_data/
+.claude/
+**/__pycache__/**
